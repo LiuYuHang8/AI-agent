@@ -1,0 +1,27 @@
+[project]
+name = "mkdir-my-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "刘宇航", email = "12856951+dqwijdiwq@user.noreply.gitee.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-openai>=1.8.11",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+mkdir-my-agent = "mkdir_my_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
